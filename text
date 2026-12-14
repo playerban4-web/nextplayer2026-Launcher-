@@ -1,0 +1,13 @@
+meu-minecraft-launcher/
+├── src/
+│   └── main/
+│       ├── java/com/exemplo/launcher/
+│       │   ├── Main.java
+│       │   ├── auth/          # Autenticação (ex.: fluxo oficial Microsoft/Mojang)
+│       │   ├── game/          # Download de versões, libs, natives e launch do processo
+│       │   └── ui/            # Interface gráfica (JavaFX ou Swing)
+│       └── resources/
+│           └── icon.png
+├── pom.xml (ou build.gradle)
+├── .gitignore
+└── README.md
